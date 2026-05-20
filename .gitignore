@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.logs/
+outputs/runs.json
+outputs/*.log
+outputs/.logs/
+COMMIT_MSG_TMP
